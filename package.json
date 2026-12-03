@@ -1,0 +1,20 @@
+{
+  "name": "md2pptx",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "md2pptx": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "@marp-team/marp-core": "^4.1.0",
+    "fontkit": "^2.0.4",
+    "jszip": "^3.10.2",
+    "postcss": "^8.5.30",
+    "pptxgenjs": "^4.0.1",
+    "puppeteer-core": "^24.15.0"
+  }
+}

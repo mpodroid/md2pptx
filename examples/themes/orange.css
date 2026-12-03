@@ -1,0 +1,27 @@
+/* @theme orange */
+@import-theme 'default';
+
+section.lead h1 {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    margin: 0px;
+    padding: 0px;
+    padding-top: 100px;
+    height: 200px;
+    width: 100%;
+    font-size: 3em;
+    vertical-align: middle;
+    text-align: center;
+    background: rgb(57,129,238);
+    border-bottom: solid 5px #ff9900;
+    color: white;
+}
+
+
+.big-centered {
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
